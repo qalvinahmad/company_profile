@@ -12,15 +12,17 @@ Company website of PT QALVIN INDUSTRY TECHNOLOGY, a software company in Banjarne
 
 ## Features
 
-- Scroll-driven 3D illustration hero on large screens, with a still image on phones and for reduced motion
+- Scroll-driven 3D illustration hero that introduces the company's three lines of business
 - Services and website packages with prices in rupiah
+- Layer farm and packaged eggs, with hen count and pack types read from the database
+- One QR code for the latest egg production batch
 - Company legal data with sensitive numbers masked
 - Terms, refund and privacy pages
 - Responsive layout
 
 ## Built with
 
-Next.js, React, TypeScript, Tailwind CSS, deployed on Vercel.
+Next.js, React, TypeScript, Tailwind CSS, Supabase, deployed on Vercel.
 
 ## Screenshots
 
