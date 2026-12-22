@@ -12,10 +12,11 @@ Company website of PT QALVIN INDUSTRY TECHNOLOGY, a software company in Banjarne
 
 ## Features
 
-- Scroll-driven 3D illustration hero that introduces the company's three lines of business
+- Scroll-driven 3D illustration hero that introduces software, the layer farm and farm products
 - Services and website packages with prices in rupiah
-- Layer farm and packaged eggs, with hen count and pack types read from the database
-- One QR code for the latest egg production batch
+- Three farm products: cage-free eggs, vertical-farm corn and fertilizer from chicken waste
+- A daily QR code for the egg batch
+- English and Indonesian
 - Company legal data with sensitive numbers masked
 - Terms, refund and privacy pages
 - Responsive layout
